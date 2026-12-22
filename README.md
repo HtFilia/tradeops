@@ -325,3 +325,7 @@ idempotent retries. The existing host retention job also removes only expired
 guest evidence older than 24 hours. These changes do not establish a general
 distributed event-delivery guarantee. See [demo limits and migration](docs/DEMO.md).
 Local verification does not prove the currently deployed version has these features.
+
+## License
+
+Released under the [MIT License](LICENSE).
